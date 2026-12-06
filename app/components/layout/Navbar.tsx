@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useTranslation } from "react-i18next";
 import { FiMenu, FiX } from "react-icons/fi";
@@ -58,8 +59,14 @@ export default function Navbar() {
     <header className={styles.header}>
       <div className={styles.hud}>
         <Link href="/" prefetch={true} onNavigate={() => setMenuOpen(false)} className={styles.brand} aria-label={`Zouhair Ouaad — ${t("navigation.home")}`}>
-          <span className={styles.brandMark} aria-hidden="true">Z<span>_</span></span>
-          <span className={styles.brandName}>ZOUHAIR.MA</span>
+          <Image
+            src="/webElements/full_logo.png"
+            alt="Zouhair.od"
+            width={1080}
+            height={193}
+            priority
+            className={styles.brandLogo}
+          />
           <LinkStatus />
         </Link>
 

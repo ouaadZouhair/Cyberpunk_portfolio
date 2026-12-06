@@ -6,9 +6,14 @@ import "./globals.css";
 import "./animations.css";
 
 export const metadata: Metadata = {
-  title: { default: "Zouhair.ma", template: "%s | Zouhair.ma" },
+  title: { default: "Zouhair.od", template: "%s - Zouhair.od" },
   description: "Portfolio of Mohammed Zouhair Ouaad, a full-stack web developer building modern digital experiences.",
-  applicationName: "Zouhair.ma",
+  applicationName: "zouhair.od",
+  icons: {
+    icon: "/webElements/minimal_logo.png",
+    shortcut: "/webElements/minimal_logo.png",
+    apple: "/webElements/minimal_logo.png",
+  },
 };
 
 export const viewport: Viewport = {

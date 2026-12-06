@@ -36,6 +36,13 @@
   text-decoration: none;
 }
 
+.brandLogo {
+  display: block;
+  width: clamp(170px, 17vw, 230px);
+  height: auto;
+  object-fit: contain;
+}
+
 .brandMark {
   display: flex;
   width: 40px;
@@ -178,8 +185,7 @@
 }
 
 @media (max-width: 380px) {
-  .brandName { font-size: 16px; }
-  .brandMark { width: 32px; height: 34px; font-size: 17px; }
+  .brandLogo { width: 155px; }
   .brand { gap: 7px; }
   .topActions { gap: 4px; }
 }
